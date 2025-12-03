@@ -22,14 +22,14 @@ fun App() {
         val navController = rememberNavController()
         NavHost(
             navController = navController,
-            startDestination = LoginScreenRoute
+            startDestination = RegisterScreenRoute
         ){
-            composable<LoginScreenRoute> {
+            composable<RegisterScreenRoute> {
                 LoginScreen(
                     navController
                 )
             }
-            composable<RegisterScreenRoute> {
+            composable<LoginScreenRoute> {
                 RegisterScreen(
                     navController
                 )
