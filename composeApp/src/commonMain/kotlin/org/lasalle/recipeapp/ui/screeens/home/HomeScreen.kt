@@ -131,7 +131,7 @@ fun HomeScreen( navController: NavController){
                     contentAlignment = Alignment.Center
                 ){
                     Text(
-                        text = "S",
+                        text = "A",
                         color = colors.primary
                     )
                 }
