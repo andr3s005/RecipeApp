@@ -12,10 +12,7 @@ import org.lasalle.recipeapp.models.LoginBody
 import org.lasalle.recipeapp.models.RegisterBody
 
 class AuthViewModel() : ViewModel(){
-    // DE ALGUNA FOMRA !!! CREAR LA INSTANCIA DE KTORFIT
-    // CREAR EL SERVICIO DE AUTH
-    // ,ANDAR A LLAMAR LA API CON LOS DATOS QUE ME PIDEN
-    // TODO: UTILIZAR ESTE MENSAJE PARA UN SNACKBAR
+
     val preferences = Preferences
 
     var message by mutableStateOf("")

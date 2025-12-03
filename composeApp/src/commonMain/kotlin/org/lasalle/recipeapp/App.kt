@@ -25,7 +25,7 @@ fun App() {
             startDestination = RegisterScreenRoute
         ){
             composable<RegisterScreenRoute> {
-                LoginScreen(
+                RegisterScreen(
                     navController
                 )
             }
